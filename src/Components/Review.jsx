@@ -1,37 +1,3 @@
-// import React from 'react'
-// import Banner from '../assets/Reviewimg.png'
-
-
-// function Reviewpage () {
-//   return (
-//     <div className="h-screen bg-center text-center space-y-10  bg-cover bg-no-repeat"
-//           style={{
-//             backgroundImage: `url(${Banner})`,
-//           }}>
-            
-//  <h1 className='text-7xl font-semibold '>What our customer <br />
-// says About Us</h1>
-
-//             <div className='w-5/12 mx-auto bg-green-100 p-10 rounded-4xl'>
-               
-//                 <p className='font-semibold'>   Elementum  delivered the site with inthe timeline
-// as they requested. Inthe end, the client found a 50% 
-// increase in traffic with in days since its launch. They
-// also had an impressive ability to use technologies that
-// the company hasn`t used, which have also proved to
-// be easy to use and reliable      </p>
-//             </div>
-
-         
-        
-
-//     </div>
-//   )
-// }
-
-// export default Reviewpage 
-
-
 import React from 'react';
 import Banner from '../assets/Reviewimg.png';
 
